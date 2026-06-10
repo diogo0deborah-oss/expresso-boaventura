@@ -1,0 +1,236 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expresso Boaventura | Motofrete Belo Horizonte</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        boaventura: {
+                            dark: '#0B1120',      // Azul-escuro quase preto (Fundo premium)
+                            navy: '#152243',      // Azul-marinho corporativo (Confiança)
+                            gold: '#D97706',      // Dourado primário (Prestígio e valor)
+                            goldLight: '#F59E0B', // Dourado brilhante (Destaque e ação)
+                            slate: '#475569',     // Cinza de apoio
+                            light: '#F8FAFC'      // Fundo claro para contraste
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-boaventura-dark font-sans text-slate-100 flex flex-col min-h-screen selection:bg-boaventura-gold/20 selection:text-boaventura-goldLight">
+
+    <!-- Barra Superior de Inspiração Cristã -->
+    <div class="bg-gradient-to-r from-boaventura-navy via-boaventura-dark to-boaventura-navy text-slate-300 py-3 px-4 text-center text-xs font-semibold tracking-wider border-b border-slate-800">
+        🙏 "Tudo o que fizerem, façam de todo o coração, como para o Senhor" — Colossenses 3:23
+    </div>
+
+    <!-- Cabeçalho Principal (Logótipo & Marca) -->
+    <header class="relative overflow-hidden py-20 px-6 border-b border-slate-800/60 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-boaventura-navy/50 via-boaventura-dark to-boaventura-dark">
+        <!-- Efeitos de Brilho de Fundo (Glow Estilizado) -->
+        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-boaventura-gold/10 rounded-full filter blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <!-- Contentor do Logótipo Oficial -->
+            <div class="inline-flex flex-col items-center justify-center mb-6">
+                <!-- Logótipo Inteligente: Tenta carregar o Identity.png localmente, caso não encontre, mostra o SVG vetorizado corporativo -->
+                <div class="relative w-28 h-28 bg-gradient-to-b from-boaventura-navy to-boaventura-dark rounded-3xl flex items-center justify-center border-2 border-boaventura-gold/60 shadow-2xl p-4 transition-all duration-300 hover:border-boaventura-goldLight">
+                    <img id="brandLogo" src="Identity.png" alt="Expresso Boaventura" class="hidden w-full h-full object-contain" onerror="useFallbackLogo()">
+                    
+                    <!-- Logótipo de Contingência (SVG Vetorial Profissional de alta fidelidade) -->
+                    <div id="fallbackLogo" class="w-full h-full flex items-center justify-center">
+                        <svg class="w-16 h-16 text-boaventura-goldLight" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Escudo de Segurança de Fundo -->
+                            <path d="M50 15L80 25V55C80 70 68 82 50 87C32 82 20 70 20 55V25L50 15Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round" class="opacity-30"/>
+                            <!-- Asas de Velocidade / Linhas Dinâmicas -->
+                            <path d="M15 42H60M25 50H65M35 58H55" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                            <!-- Letras "EB" Entrelaçadas com Design Executivo -->
+                            <text x="44" y="55" fill="white" font-family="'Inter', sans-serif" font-size="24" font-weight="900" letter-spacing="-1">EB</text>
+                            <!-- Ponto de Destino do Mapa (Foco e Entrega Rápida) -->
+                            <circle cx="72" cy="46" r="5" fill="#F59E0B"/>
+                            <path d="M72 46V36" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Nome Oficial com Tipografia Exclusiva e Robusta -->
+                <h1 class="text-3xl md:text-5xl font-black tracking-tight text-white uppercase mt-4">
+                    EXPRESSO <span class="text-transparent bg-clip-text bg-gradient-to-r from-boaventura-goldLight to-amber-300">BOAVENTURA</span>
+                </h1>
+                
+                <!-- Divisor de Estilo -->
+                <div class="flex items-center gap-2 mt-2">
+                    <div class="h-1 w-12 bg-boaventura-gold rounded-full"></div>
+                    <span class="text-xs font-bold tracking-widest text-boaventura-goldLight uppercase">Logística & Motofrete</span>
+                    <div class="h-1 w-12 bg-boaventura-gold rounded-full"></div>
+                </div>
+            </div>
+
+            <p class="text-slate-300 font-semibold text-lg md:text-xl tracking-wide max-w-xl mx-auto mt-2">
+                Agilidade, Segurança & Total Responsabilidade
+            </p>
+            <p class="text-slate-400 max-w-lg mx-auto text-xs md:text-sm leading-relaxed mt-2">
+                Belo Horizonte e Região Metropolitana • Há mais de 8 anos a servir o seu dia a dia e o seu negócio com integridade cristã.
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4 mt-8">
+                <a href="#cotacao" class="bg-gradient-to-r from-boaventura-gold to-amber-500 hover:from-boaventura-goldLight hover:to-amber-400 text-boaventura-dark font-extrabold py-4 px-8 rounded-xl transition duration-300 shadow-lg shadow-boaventura-gold/20 text-center transform hover:-translate-y-0.5 tracking-wide text-xs uppercase">
+                    Fazer Cotação via WhatsApp
+                </a>
+                <a href="tel:31985127351" class="bg-boaventura-navy/80 hover:bg-boaventura-navy text-white font-semibold py-4 px-6 rounded-xl transition duration-300 border border-slate-800 text-center flex items-center justify-center gap-2 text-xs uppercase tracking-wider">
+                    <svg class="w-4 h-4 text-boaventura-goldLight" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                    Ligar (31) 98512-7351
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Apresentação Pessoal da Família (Rejane e Diogo) -->
+    <section class="max-w-4xl mx-auto -mt-8 px-4 w-full relative z-20">
+        <div class="bg-gradient-to-br from-boaventura-navy to-[#101A33] rounded-2xl shadow-2xl p-6 md:p-8 border border-slate-800/80">
+            <div class="flex flex-col md:flex-row gap-6 items-center">
+                <div class="bg-boaventura-dark w-16 h-16 rounded-2xl flex items-center justify-center shrink-0 border border-slate-800 shadow-inner text-3xl">
+                    🤝
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-2">Graça e paz, amada igreja! 😊🙏</h3>
+                    <p class="text-slate-300 leading-relaxed text-sm md:text-base">
+                        Para quem ainda não nos conhece por nome, somos a <strong class="text-boaventura-goldLight">Rejane e o Diogo</strong>. Estamos aqui para servir a nossa comunidade e apoiar as vossas empresas com soluções rápidas de entrega! O nosso compromisso é ser o vosso braço direito na correria diária de Belo Horizonte.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Áreas de Atuação Especializada -->
+    <main class="max-w-4xl mx-auto px-4 py-16 w-full flex-grow">
+        <div class="text-center mb-12">
+            <h2 class="text-2xl md:text-3xl font-extrabold text-white">Como podemos ajudar hoje?</h2>
+            <p class="text-slate-400 mt-2 text-sm md:text-base">Serviços corporativos e particulares executados com total integridade</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+            <!-- Card 1: Empresas e Escritórios -->
+            <div class="bg-boaventura-navy/30 hover:bg-boaventura-navy/60 rounded-2xl p-6 border border-slate-800/80 shadow-md transition duration-300 flex gap-4 group">
+                <div class="p-3 bg-boaventura-navy rounded-xl text-boaventura-goldLight group-hover:bg-boaventura-gold group-hover:text-boaventura-dark h-fit transition duration-300 shadow-lg">
+                    <!-- Icon: Document -->
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white text-lg mb-1.5 group-hover:text-boaventura-goldLight transition duration-200">Empresas e Escritórios</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Envio rápido e confidencial de contratos, documentos fiscais, faturas e malotes periódicos com segurança e protocolo.</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Área da Saúde -->
+            <div class="bg-boaventura-navy/30 hover:bg-boaventura-navy/60 rounded-2xl p-6 border border-slate-800/80 shadow-md transition duration-300 flex gap-4 group">
+                <div class="p-3 bg-boaventura-navy rounded-xl text-boaventura-goldLight group-hover:bg-boaventura-gold group-hover:text-boaventura-dark h-fit transition duration-300 shadow-lg">
+                    <!-- Icon: Health -->
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white text-lg mb-1.5 group-hover:text-boaventura-goldLight transition duration-200">Área da Saúde</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Logística e transporte cuidadoso de receitas médicas, exames laboratoriais, laudos e produtos farmacêuticos urgentes.</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Comércio e E-commerce -->
+            <div class="bg-boaventura-navy/30 hover:bg-boaventura-navy/60 rounded-2xl p-6 border border-slate-800/80 shadow-md transition duration-300 flex gap-4 group">
+                <div class="p-3 bg-boaventura-navy rounded-xl text-boaventura-goldLight group-hover:bg-boaventura-gold group-hover:text-boaventura-dark h-fit transition duration-300 shadow-lg">
+                    <!-- Icon: Delivery Box -->
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path></svg>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white text-lg mb-1.5 group-hover:text-boaventura-goldLight transition duration-200">Comércio e E-commerce</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Entregas rápidas de mercadorias vendidas online. Agilidade local para fidelizar os seus clientes e otimizar vendas.</p>
+                </div>
+            </div>
+
+            <!-- Card 4: Particular -->
+            <div class="bg-boaventura-navy/30 hover:bg-boaventura-navy/60 rounded-2xl p-6 border border-slate-800/80 shadow-md transition duration-300 flex gap-4 group">
+                <div class="p-3 bg-boaventura-navy rounded-xl text-boaventura-goldLight group-hover:bg-boaventura-gold group-hover:text-boaventura-dark h-fit transition duration-300 shadow-lg">
+                    <!-- Icon: Runner -->
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white text-lg mb-1.5 group-hover:text-boaventura-goldLight transition duration-200">Particular</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Qualquer correria ou tarefa urgente do seu dia a dia que precise de ser resolvida com segurança sem que tenha de sair de casa.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Módulo de Orçamentos Interativo com a Identidade Boaventura -->
+        <section id="cotacao" class="bg-gradient-to-br from-boaventura-navy to-boaventura-dark rounded-3xl p-6 md:p-10 text-white shadow-2xl relative overflow-hidden border border-slate-800">
+            <!-- Glow Accent -->
+            <div class="absolute -top-40 -left-40 w-96 h-96 bg-boaventura-gold/10 rounded-full filter blur-[120px] pointer-events-none"></div>
+
+            <div class="relative z-10 max-w-2xl mx-auto">
+                <div class="text-center mb-8">
+                    <span class="bg-boaventura-gold/10 text-boaventura-goldLight font-bold px-4 py-1.5 rounded-full text-[10px] tracking-widest uppercase border border-boaventura-gold/20">Solicitação Inteligente</span>
+                    <h3 class="text-2xl md:text-3xl font-extrabold mt-4">Calculadora de Cotações</h3>
+                    <p class="text-slate-400 text-xs md:text-sm mt-2">Introduza os dados e clique para enviar a mensagem formatada para o nosso WhatsApp!</p>
+                </div>
+
+                <form id="quoteForm" onsubmit="sendWhatsAppQuote(event)" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="clientName" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">O seu Nome / Empresa</label>
+                            <input type="text" id="clientName" required class="w-full bg-boaventura-dark/60 border border-slate-700/60 rounded-xl py-3.5 px-4 text-white placeholder-slate-500 focus:outline-none focus:border-boaventura-gold transition duration-200 text-sm shadow-inner" placeholder="Ex: Diogo Silva">
+                        </div>
+                        <div>
+                            <label for="serviceType" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Segmento de Serviço</label>
+                            <select id="serviceType" class="w-full bg-boaventura-dark/60 border border-slate-700/60 rounded-xl py-3.5 px-4 text-white focus:outline-none focus:border-boaventura-gold transition duration-200 text-sm shadow-inner">
+                                <option value="Empresas e Escritórios">🏢 Empresas e Escritórios</option>
+                                <option value="Área da Saúde">🏥 Área da Saúde</option>
+                                <option value="Comércio e E-commerce">🛍️ Comércio e E-commerce</option>
+                                <option value="Particular / Pessoal">📄 Particular / Uso Pessoal</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="pickupAddress" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Bairro de Recolha (BH e Região)</label>
+                            <input type="text" id="pickupAddress" required class="w-full bg-boaventura-dark/60 border border-slate-700/60 rounded-xl py-3.5 px-4 text-white placeholder-slate-500 focus:outline-none focus:border-boaventura-gold transition duration-200 text-sm shadow-inner" placeholder="Ex: Savassi, BH">
+                        </div>
+                        <div>
+                            <label for="deliveryAddress" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Bairro de Entrega</label>
+                            <input type="text" id="deliveryAddress" required class="w-full bg-boaventura-dark/60 border border-slate-700/60 rounded-xl py-3.5 px-4 text-white placeholder-slate-500 focus:outline-none focus:border-boaventura-gold transition duration-200 text-sm shadow-inner" placeholder="Ex: Eldorado, Contagem">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="obs" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Instruções / O que vamos transportar? (Opcional)</label>
+                        <textarea id="obs" rows="3" class="w-full bg-boaventura-dark/60 border border-slate-700/60 rounded-xl py-3.5 px-4 text-white placeholder-slate-500 focus:outline-none focus:border-boaventura-gold transition duration-200 text-sm shadow-inner" placeholder="Ex: Preciso de protocolo assinado de volta, entrega de documento frágil, etc."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-gradient-to-r from-boaventura-gold to-amber-500 hover:from-boaventura-goldLight hover:to-amber-400 text-boaventura-dark font-black py-4 px-6 rounded-xl transition duration-300 shadow-xl shadow-boaventura-gold/10 flex items-center justify-center gap-3 text-sm uppercase tracking-wider">
+                        <!-- WhatsApp SVG -->
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 1.977 14.07 1.953 12.01 1.95c-5.437 0-9.865 4.37-9.869 9.8.001 1.76.47 3.479 1.36 5.011L2.47 20.473l3.877-.993-.3.178zM17.15 14.39c-.28-.14-1.65-.81-1.905-.9a.35.35 0 00-.31 0c-.09.14-.38.48-.47.57-.09.1-.18.11-.46-.03-.28-.14-1.18-.43-2.25-1.39-.83-.74-1.39-1.65-1.55-1.93-.17-.28-.02-.43.12-.57.13-.13.28-.33.42-.49.14-.16.19-.28.28-.46.09-.18.05-.33-.02-.47-.07-.14-.63-1.52-.86-2.08-.23-.55-.47-.48-.64-.49-.16-.01-.35-.01-.54-.01s-.5.07-.76.35c-.26.28-1 1.01-1 2.46s1.05 2.85 1.2 3.05c.15.2 2.07 3.22 5.03 4.5.7.3 1.25.48 1.68.62.71.22 1.35.19 1.86.11.57-.08 1.65-.67 1.88-1.32.23-.65.23-1.21.16-1.32-.07-.12-.26-.18-.54-.32z"/></svg>
+                        Calcular e Enviar Orçamento
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pilares & Diferenciais da Empresa -->
+    <section class="bg-boaventura-navy/20 border-t border-slate-800 py-16 px-4">
+        <div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div class="p-2 group">
+                <span class="text-4xl text-boaventura-goldLight block mb-3 transform group-hover:scale-110 transition duration-300">⏱️</span>
